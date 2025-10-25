@@ -1,0 +1,33 @@
+.not-found {
+  height: 47vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found h1 {
+  font-size: 8rem;
+  color: #007bff;
+}
+
+.not-found h2 {
+  font-weight: 600;
+  color: #222;
+}
+
+.not-found p {
+  color: #666;
+  max-width: 400px;
+}
+
+.not-found button {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.not-found button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}

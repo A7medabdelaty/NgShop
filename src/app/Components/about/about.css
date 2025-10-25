@@ -1,0 +1,33 @@
+.about-section {
+  max-width: 1100px;
+}
+
+.about-section h2 {
+  font-weight: 700;
+  color: #222;
+}
+
+.about-section p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-section img {
+  object-fit: cover;
+}
+
+.about-section .btn-primary {
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    text-align: center;
+  }
+
+  .about-section img {
+    margin-bottom: 20px;
+  }
+}

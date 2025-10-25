@@ -1,0 +1,22 @@
+<div class="card product-card" appHover appHoverColor>
+  <img [src]="product?.thumbnail" class="card-img-top" alt="{{ product?.title }}" />
+  <div class="card-body">
+    <h5 class="card-title">{{ product?.title }}</h5>
+    <p class="card-text">{{ product?.description }}</p>
+    <div class="d-flex justify-content-between align-items-center">
+      <span class="h6 mb-0">{{ product?.price | currency : 'EGP ' }}</span>
+      @if(oldPrice && oldPrice > product?.price!){
+      <del
+        ><span class="h6 mb-0">{{ oldPrice | currency : 'EGP ' }}</span></del
+      >
+      }
+      <small [innerHTML]="product!.rating | ratingStars" style="color: gold"></small>
+    </div>
+  </div>
+  <div class="card-footer d-flex justify-content-between">
+    <button class="btn btn-primary btn-sm">Add to Cart</button>
+    <button class="btn btn-outline-secondary btn-sm">
+      <i class="bi bi-heart"></i>
+    </button>
+  </div>
+</div>

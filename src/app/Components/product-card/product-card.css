@@ -1,0 +1,26 @@
+.card {
+  width: 100%;
+  max-width: 320px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+
+.card img {
+  height: 200px;
+  object-fit: fill;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.card-body {
+  flex: 1;
+}
+
+.card-footer {
+  background-color: transparent;
+  border-top: none;
+}

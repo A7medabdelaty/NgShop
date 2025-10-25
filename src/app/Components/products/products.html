@@ -1,0 +1,24 @@
+<div class="container mt-5">
+  <h2>Our Products</h2>
+
+  <div class="btn-group mb-4 flex-wrap d-flex" role="group" aria-label="Category filter">
+    @for (category of categories; track $index) {
+    <button
+      type="button"
+      class="btn btn-outline-primary me-2 mb-2"
+      (click)="selectedCategory = category.slug"
+      [class.active]="selectedCategory === category.slug"
+    >
+      {{ category.name }}
+    </button>
+    }
+  </div>
+
+  <div class="row">
+    @for (product of getProductsByCategory(); track $index) {
+    <div class="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
+      <app-product-card [product]="product" (click)="viewProductDetails(product.id)" />
+    </div>
+    }
+  </div>
+</div>
